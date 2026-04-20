@@ -1,0 +1,5 @@
+﻿  Source.cpp
+C:\c_projects\Timsort\Timsort\Source.cpp(11,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Timsort.cpp
+  Создание кода...
+  Timsort.vcxproj -> C:\c_projects\Timsort\Debug\Timsort.exe
